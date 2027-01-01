@@ -115,11 +115,11 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   layer3:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '5'}
   - ''
   - ''
   - $$mdi:chevron-up$$
@@ -143,11 +143,11 @@ layers:
   - ''
   - ''
   - ''
-  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '5'}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - ''
   - {t: ▽, type: trans}
   - $$mdi:backspace-reverse$$
@@ -190,44 +190,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  game:
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - ⌃
-  - A
-  - S
-  - D
-  - F
-  - G
-  - H
-  - J
-  - K
-  - L
-  - SEMI
-  - APOS
-  - $$mdi:apple-keyboard-shift$$
-  - Z
-  - X
-  - C
-  - V
-  - B
-  - N
-  - M
-  - COMMA
-  - DOT
-  - FSLH
-  - $$mdi:apple-keyboard-shift$$
-  - $$mdi:backspace$$
-  - $$mdi:keyboard-space$$
-  - {t: default, h: toggle}
 combos:
 - p: [24, 25]
   k: ABC
@@ -264,8 +226,3 @@ combos:
 - p: [17, 18, 19]
   k: layer3
   l: [default]
-- p: [10, 22]
-  k: ESC
-  l: [game]
-- p: [10, 22, 35]
-  k: {t: game, h: toggle}
