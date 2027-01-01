@@ -21,7 +21,7 @@ layers:
   - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
   - {t: K, h: '$$mdi:apple-keyboard-option$$'}
   - {t: L, h: '$$mdi:apple-keyboard-command$$'}
-  - {t: '-', h: layer3}
+  - {t: MINUS, h: layer3}
   - VOLUME DOWN
   - $$mdi:apple-keyboard-shift$$
   - Z
@@ -31,9 +31,9 @@ layers:
   - B
   - N
   - M
-  - ','
-  - .
-  - /
+  - COMMA
+  - DOT
+  - SLASH
   - VOLUME UP
   - $$mdi:backspace$$
   - {t: '$$mdi:keyboard-space$$', h: layer1}
@@ -44,34 +44,34 @@ layers:
   - ''
   - ''
   - BOOT
-  - ^
-  - '`'
-  - '['
-  - ']'
-  - '@'
+  - CARET
+  - GRAVE
+  - LBKT
+  - RBKT
+  - AT SIGN
   - ''
-  - '!'
-  - '"'
-  - '#'
-  - $
-  - '%'
-  - '&'
-  - ''''
-  - (
-  - )
-  - _
+  - EXCL
+  - DQT
+  - HASH
+  - DLLR
+  - PRCNT
+  - AMPS
+  - SQT
+  - LPAR
+  - RPAR
+  - UNDER
   - ''
   - ''
-  - /
-  - '*'
-  - '-'
-  - +
+  - SLASH
+  - STAR
+  - MINUS
+  - PLUS
   - ''
-  - '|'
-  - '~'
-  - '{'
-  - '}'
-  - ¥
+  - PIPE
+  - TILDE
+  - LBRC
+  - RBRC
+  - BSLH
   - ''
   - {t: ▽, type: trans}
   - {type: held}
@@ -100,15 +100,15 @@ layers:
   - '0'
   - ''
   - ''
-  - /
-  - '*'
-  - '-'
-  - +
+  - SLASH
+  - STAR
+  - MINUS
+  - PLUS
   - ''
   - F11
   - F12
-  - ','
-  - .
+  - COMMA
+  - DOT
   - ''
   - ''
   - {t: ▽, type: trans}
@@ -211,8 +211,8 @@ layers:
   - J
   - K
   - L
-  - ;
-  - ':'
+  - SEMI
+  - APOS
   - $$mdi:apple-keyboard-shift$$
   - Z
   - X
@@ -221,9 +221,9 @@ layers:
   - B
   - N
   - M
-  - ','
-  - .
-  - /
+  - COMMA
+  - DOT
+  - FSLH
   - $$mdi:apple-keyboard-shift$$
   - $$mdi:backspace$$
   - $$mdi:keyboard-space$$
@@ -253,13 +253,13 @@ combos:
   k: ESC
   l: [default]
 - p: [7, 8]
-  k: '"'
+  k: DQT
   l: [default]
 - p: [6, 7]
-  k: ;
+  k: SEMICOLON
   l: [default]
 - p: [29, 30]
-  k: ':'
+  k: COLON
   l: [default]
 - p: [17, 18, 19]
   k: layer3
