@@ -66,7 +66,7 @@ layers:
   - STAR
   - MINUS
   - PLUS
-  - ''
+  - EQUAL
   - PIPE
   - TILDE
   - LBRC
