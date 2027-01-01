@@ -28,7 +28,7 @@
             bindings = <
              &none        &none        &none        &none        &bootloader  &kp CARET    &kp GRAVE    &kp LBKT     &kp RBKT     &kp AT_SIGN
 &none        &kp EXCL     &kp DQT      &kp HASH     &kp DLLR     &kp PRCNT    &kp AMPS     &kp SQT      &kp LPAR     &kp RPAR     &kp UNDER    &none
-&none        &kp SLASH    &kp STAR     &kp MINUS    &kp PLUS     &none        &kp PIPE     &kp TILDE    &kp LBRC     &kp RBRC     &kp BSLH     &none
+&none        &kp SLASH    &kp STAR     &kp MINUS    &kp PLUS     &kp EQUAL    &kp PIPE     &kp TILDE    &kp LBRC     &kp RBRC     &kp BSLH     &none
                                                &trans            &trans                                                   &trans
             >;
         };
