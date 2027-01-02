@@ -138,10 +138,10 @@ layers:
   - {type: held}
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - HOME
+  - PG UP
+  - PG DN
+  - END
   - ''
   - ''
   - ''
